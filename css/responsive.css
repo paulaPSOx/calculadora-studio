@@ -1,0 +1,345 @@
+/* ---------- Responsivo ---------- */
+@media (max-width: 860px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .history-list {
+    min-height: 140px;
+    max-height: 280px;
+  }
+  .empty-history {
+    min-height: 120px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    padding: 12px 14px;
+  }
+  .page {
+    padding: 0 10px 16px;
+  }
+  .device {
+    padding: 12px;
+    border-radius: 20px;
+  }
+  .keypad, .memory-keys {
+    gap: 6px;
+  }
+  .key {
+    min-height: 48px;
+    font-size: 21px;
+  }
+  .key.science {
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width: 360px) {
+  .page {
+    padding-inline: 6px;
+  }
+  .device {
+    padding: 8px;
+  }
+  .scientific-keys, .keypad, .memory-keys {
+    gap: 4px;
+  }
+  .key {
+    min-height: 48px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-bottom: 20px;
+  }
+
+}
+
+/* Telas grandes */
+@media (min-width: 1440px) {
+  .page {
+    max-width: 940px;
+  }
+  .workspace {
+    grid-template-columns: 440px minmax(0, 1fr);
+  }
+
+}
+
+/* Respeita recortes de tela */
+.topbar, .page {
+  padding-left: max(10px, env(safe-area-inset-left));
+  padding-right: max(10px, env(safe-area-inset-right));
+}
+
+/* ---------- Calculadora inteira na tela ---------- */
+/* A altura do aparelho segue a da janela e as teclas se ajustam a ela */
+:root {
+  --top: 52px;
+}
+
+.topbar {
+  padding-block: 8px;
+}
+
+.page {
+  padding-bottom: 16px;
+}
+
+.device {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - var(--top) - 8px);
+  height: calc(100dvh - var(--top) - 8px);
+  max-height: 700px;
+}
+
+.device:has(#panel-calc[hidden]) {
+  height: auto;
+  max-height: none;
+}
+
+#panel-calc {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.memory-keys, .scientific-keys, .keypad {
+  grid-auto-rows: minmax(0, 1fr);
+  min-height: 0;
+}
+
+.memory-keys {
+  flex: .7;
+}
+
+.scientific-keys {
+  flex: 2.3;
+}
+
+.keypad {
+  flex: 5;
+}
+
+.device .key {
+  min-height: 0;
+}
+
+.keyboard-help {
+  margin-top: 10px;
+}
+
+/* Em pé ou tablet: centraliza na altura que sobrar */
+@media (max-width: 899px) {
+  .device {
+    margin-block: max(0px, calc((100dvh - var(--top) - 708px) / 2));
+  }
+
+}
+
+/* Computador: calculadora no centro da tela, histórico ao lado */
+@media (min-width: 900px) and (min-height: 521px) {
+  .topbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  .page {
+    display: grid;
+    align-content: center;
+    max-width: none;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-block: 12px;
+  }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr) 400px minmax(0, 1fr);
+    align-items: center;
+  }
+  .device {
+    grid-column: 2;
+    height: calc(100vh - 24px);
+    height: calc(100dvh - 24px);
+  }
+  .tape {
+    grid-column: 3;
+    width: 100%;
+    max-width: 360px;
+  }
+
+}
+
+/* Telas baixas: visor, abas e avisos mais compactos */
+@media (max-height: 700px) {
+  .device {
+    padding: 10px;
+  }
+  .mode-tab {
+    padding-block: 6px;
+  }
+  .lcd {
+    margin: 8px 0;
+    padding-block: 4px 6px;
+  }
+  .lcd-status {
+    min-height: 22px;
+  }
+  .display {
+    font-size: 30px;
+  }
+  .angle-control {
+    margin-bottom: 6px;
+  }
+  .memory-keys, .scientific-keys {
+    margin-bottom: 6px;
+  }
+  .keypad, .memory-keys, .scientific-keys {
+    gap: 5px;
+  }
+  .keyboard-help {
+    display: none;
+  }
+  .tool-chip {
+    min-height: 32px;
+  }
+  .tool-form {
+    gap: 6px;
+    margin: 8px 0;
+  }
+  .tool-field {
+    gap: 2px;
+  }
+  .tool-field input, .tool-field select {
+    padding-block: 6px;
+  }
+  .tool-results {
+    padding-block: 6px;
+  }
+  .tool-results div {
+    padding: 2px 0;
+  }
+
+}
+
+/* Celular deitado: visor ao lado das teclas */
+@media (orientation: landscape) and (max-height: 520px) {
+  .topbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding-inline: 8px;
+  }
+  .page {
+    padding: 6px max(10px, env(safe-area-inset-right)) 12px max(52px, env(safe-area-inset-left));
+  }
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: none;
+  }
+  .device {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 8px;
+    margin: 0;
+    height: calc(100vh - 12px);
+    height: calc(100dvh - 12px);
+  }
+  .mode-tabs {
+    grid-column: 1 / -1;
+  }
+  .lcd {
+    margin: 0;
+    align-self: start;
+  }
+  .device:has(#scientific:not([hidden])) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 5fr);
+  }
+  #panel-calc:has(#scientific:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-rows: auto minmax(0, 1fr) minmax(0, 3fr);
+    column-gap: 8px;
+  }
+  #panel-calc:has(#scientific:not([hidden])) .angle-control {
+    grid-column: 1;
+  }
+  #panel-calc:has(#scientific:not([hidden])) .memory-keys {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  #panel-calc:has(#scientific:not([hidden])) .scientific-keys {
+    grid-column: 1;
+    grid-row: 3;
+    margin: 0;
+  }
+  #panel-calc:has(#scientific:not([hidden])) .keypad {
+    grid-column: 2;
+    grid-row: 1 / -1;
+  }
+  .key {
+    font-size: 18px;
+  }
+  #panel-tools:not([hidden]) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 10px;
+    align-items: start;
+  }
+  .tool-picker {
+    grid-row: span 2;
+  }
+  .tool-form {
+    margin: 0 0 6px;
+  }
+
+}
+
+/* Menu fixo na lateral: calculadora e histórico lado a lado no espaço restante */
+body:has(.drawer[open]:not(:modal)) {
+  padding-left: 300px;
+}
+
+body:has(.drawer[open]:not(:modal)) .drawer {
+  width: 300px;
+  z-index: 5;
+}
+
+body:has(.drawer[open]:not(:modal)) .topbar {
+  left: 300px;
+}
+
+body:has(.drawer[open]:not(:modal)) .workspace {
+  grid-template-columns: 400px minmax(0, 360px);
+  justify-content: center;
+}
+
+body:has(.drawer[open]:not(:modal)) .device {
+  grid-column: 1;
+}
+
+body:has(.drawer[open]:not(:modal)) .tape {
+  grid-column: 2;
+}
+
+body:has(.drawer[open]:not(:modal)) .tape {
+  align-self: start;
+}

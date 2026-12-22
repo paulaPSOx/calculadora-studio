@@ -1,0 +1,123 @@
+/* ---------- Histórico (fita de papel) ---------- */
+.tape {
+  padding: 18px 16px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  box-shadow: 0 14px 28px -20px rgba(0,0,0,.4);
+}
+
+.tape-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.tape-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+}
+
+.count {
+  min-width: 24px;
+  padding: 1px 7px;
+  border-radius: 5px;
+  background: var(--page);
+  font: 500 13px var(--mono);
+  text-align: center;
+}
+
+.text-button {
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.text-button:hover {
+  background: var(--page);
+}
+
+.history-list {
+  min-height: 260px;
+  max-height: 480px;
+  padding-right: 4px;
+  overflow-y: auto;
+  font-family: var(--mono);
+}
+
+.history-item {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.history-item-top, .history-result-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.history-expression {
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-time {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.history-result-row {
+  margin-top: 4px;
+}
+
+.history-result {
+  overflow: hidden;
+  font-size: 20px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+}
+
+.history-use {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+  font: 13px var(--sans);
+  white-space: nowrap;
+}
+
+.history-use:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.empty-history {
+  display: grid;
+  place-content: center;
+  gap: 6px;
+  min-height: 240px;
+  color: var(--muted);
+  font: 14px var(--sans);
+  text-align: center;
+}
+
+.empty-history strong {
+  color: var(--ink);
+}
+
+.tape-note {
+  padding-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}

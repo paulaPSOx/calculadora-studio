@@ -1,0 +1,252 @@
+/* ---------- Cabeçalho ---------- */
+.topbar {
+  display: flex;
+  padding: 10px 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  letter-spacing: -.2px;
+}
+
+.brand-name {
+  display: grid;
+  line-height: 1.25;
+}
+
+.brand-name small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.logo {
+  width: 38px;
+  height: 38px;
+  flex: none;
+}
+
+.logo-edge {
+  fill: var(--key-edge);
+}
+
+.logo-body {
+  fill: var(--body);
+}
+
+.logo-lcd {
+  fill: var(--lcd-bg);
+}
+
+.logo-digit {
+  fill: var(--lcd-ink);
+}
+
+.logo-key {
+  fill: var(--key);
+}
+
+.logo-accent {
+  fill: var(--accent);
+}
+
+.logo-sign {
+  fill: var(--on-accent);
+}
+
+.topbar-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.palette-picker {
+  display: flex;
+  padding: 3px 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+}
+
+.swatch::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--swatch);
+}
+
+.swatch[aria-pressed="true"]::before {
+  box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink);
+}
+
+.icon-button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+.icon-moon, :root[data-theme="dark"] .icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .icon-moon {
+  display: block;
+}
+
+/* ---------- Layout ---------- */
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 24px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* ---------- Menu lateral ---------- */
+.drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(300px, 85vw);
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: var(--page);
+  color: var(--ink);
+  translate: -100% 0;
+  transition: translate .25s ease, overlay .25s allow-discrete, display .25s allow-discrete;
+}
+
+.drawer[open] {
+  translate: 0 0;
+}
+
+@starting-style {
+  .drawer:modal {
+    translate: -100% 0;
+  }
+
+}
+
+.drawer::backdrop {
+  background: rgba(0,0,0,.45);
+}
+
+.drawer-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 100%;
+  padding: 16px 16px calc(16px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.drawer-header .icon-button {
+  flex: none;
+}
+
+.drawer-header #menu-close {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+html:has(.drawer:modal) {
+  overflow: hidden;
+}
+
+/* Com o menu aberto, o X do painel é o único controle de fechamento visível. */
+body:has(#menu[open]) #menu-open {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ---------- Rodapé e aviso ---------- */
+.footer {
+  display: grid;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer strong {
+  color: var(--ink);
+}
+
+.social {
+  display: flex;
+  gap: 8px;
+}
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+}
+
+.social a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.toast {
+  position: fixed;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  left: 50%;
+  z-index: 30;
+  max-width: calc(100% - 32px);
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--page);
+  font-size: 14px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 10px);
+  transition: opacity .2s, transform .2s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

@@ -1,0 +1,94 @@
+/* ---------- Fontes locais ---------- */
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+}
+
+/* ---------- Tokens ---------- */
+:root {
+  color-scheme: light;
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --page: #e9e6df;
+  --body: #d6d1c7;
+  --body-edge: #b8b2a6;
+  --ink: #25231f;
+  --muted: #5f5a50;
+  --line: #c9c3b6;
+  --key: #f6f4ee;
+  --key-fn: #c4beb2;
+  --key-op: #aaa497;
+  --key-edge: #8d877a;
+  --lcd-bg: #cdd5c0;
+  --lcd-ink: #1f281c;
+  --lcd-dim: #44523f;
+  --paper: #faf8f1;
+  --accent-light: #cf4f14;
+  --accent-dark: #ff8a50;
+  --accent: var(--accent-light);
+  --on-accent: #ffffff;
+  --accent-edge: color-mix(in srgb, var(--accent) 65%, #000);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #1b1a18;
+  --body: #2d2b28;
+  --body-edge: #12110f;
+  --ink: #eeeae1;
+  --muted: #a8a296;
+  --line: #3e3b36;
+  --key: #46433e;
+  --key-fn: #353330;
+  --key-op: #55514a;
+  --key-edge: #0e0d0c;
+  --lcd-bg: #16201a;
+  --lcd-ink: #c4efb4;
+  --lcd-dim: #7da676;
+  --paper: #24221f;
+  --accent: var(--accent-dark);
+  --on-accent: #1a1209;
+}
+
+:root[data-skin="blue"] {
+  --accent-light: #2a6fc0;
+  --accent-dark: #7db4f5;
+}
+
+:root[data-skin="green"] {
+  --accent-light: #1f7a5c;
+  --accent-dark: #6bd1b2;
+}
+
+:root[data-skin="violet"] {
+  --accent-light: #6957d8;
+  --accent-dark: #a79bff;
+}
+
+:root[data-skin="rose"] {
+  --accent-light: #c24d74;
+  --accent-dark: #f09ab7;
+}

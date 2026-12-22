@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprenda a usar a Calculadora Studio: operações básicas, funções científicas, ferramentas de rotina, memória e histórico.">
+  <meta name="theme-color" content="#e9e6df">
+  <title>Guia de uso — Calculadora Studio</title>
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/guide.css">
+</head>
+<body class="guide-page">
+  <header class="guide-header">
+    <a class="brand" href="index.html" aria-label="Voltar à Calculadora Studio">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect class="logo-edge" x="4" y="5" width="56" height="57" rx="14"/><rect class="logo-body" x="4" y="2" width="56" height="56" rx="14"/><rect class="logo-lcd" x="11" y="9" width="42" height="14" rx="4"/><rect class="logo-digit" x="35" y="14" width="13" height="4" rx="2"/><rect class="logo-key" x="11" y="28" width="19" height="11" rx="4"/><rect class="logo-key" x="34" y="28" width="19" height="11" rx="4"/><rect class="logo-key" x="11" y="42" width="19" height="11" rx="4"/><rect class="logo-accent" x="34" y="42" width="19" height="11" rx="4"/><rect class="logo-sign" x="39" y="45" width="9" height="2" rx="1"/><rect class="logo-sign" x="39" y="49" width="9" height="2" rx="1"/></svg>
+      <span class="brand-name">Calculadora Studio<small>Central de ajuda</small></span>
+    </a>
+    <a class="back-link" href="index.html">← Voltar à calculadora</a>
+  </header>
+
+  <main class="guide-main">
+    <section class="guide-hero">
+      <span class="eyebrow">GUIA RÁPIDO</span>
+      <h1>Entenda como usar cada calculadora.</h1>
+      <p>Veja para que serve cada modo, como preencher as ferramentas e alguns exemplos para conferir seus resultados.</p>
+      <a class="primary-link" href="index.html">Abrir Calculadora Studio <span aria-hidden="true">→</span></a>
+    </section>
+
+    <nav class="guide-toc" aria-label="Nesta página">
+      <a href="#basica">Básica</a><a href="#cientifica">Científica</a><a href="#ferramentas">Ferramentas</a><a href="#memoria">Memória e histórico</a><a href="#atalhos">Atalhos</a>
+    </nav>
+
+    <section class="guide-section" id="basica">
+      <div class="section-kicker">01 · OPERAÇÕES DO DIA A DIA</div>
+      <h2>Calculadora básica</h2>
+      <p>Use o teclado numérico para montar uma expressão e pressione <strong>=</strong> para calcular. A calculadora respeita a prioridade das operações: multiplicação e divisão são feitas antes de soma e subtração.</p>
+      <div class="example-grid">
+        <article class="example"><span>Exemplo</span><code>8 + 4 × 2</code><strong>16</strong><small>Primeiro 4 × 2, depois + 8.</small></article>
+        <article class="example"><span>Com parênteses</span><code>(8 + 4) × 2</code><strong>24</strong><small>O que está entre parênteses vem primeiro.</small></article>
+        <article class="example"><span>Porcentagem</span><code>200 + 10%</code><strong>220</strong><small>Acrescenta 10% ao valor 200.</small></article>
+      </div>
+      <ul class="guide-list">
+        <li><strong>AC:</strong> limpa toda a expressão.</li>
+        <li><strong>⌫:</strong> apaga o último número ou trecho digitado.</li>
+        <li><strong>±:</strong> troca o sinal do último número.</li>
+        <li><strong>%:</strong> transforma o número em percentual. Em uma soma ou subtração, calcula a porcentagem sobre o valor anterior.</li>
+      </ul>
+    </section>
+
+    <section class="guide-section" id="cientifica">
+      <div class="section-kicker">02 · MATEMÁTICA AVANÇADA</div>
+      <h2>Calculadora científica</h2>
+      <p>Abra a aba <strong>Científica</strong> para acessar funções trigonométricas, logaritmos, potências, raízes e constantes matemáticas.</p>
+      <div class="guide-table-wrap"><table>
+        <thead><tr><th>Tecla</th><th>O que faz</th><th>Exemplo</th></tr></thead>
+        <tbody>
+          <tr><td>sin, cos, tan</td><td>Seno, cosseno e tangente.</td><td>sin(30) = 0,5</td></tr>
+          <tr><td>ln, log</td><td>Logaritmo natural e base 10.</td><td>log(100) = 2</td></tr>
+          <tr><td>√, ∛</td><td>Raiz quadrada e cúbica.</td><td>√(25) = 5</td></tr>
+          <tr><td>x², xʸ, x!</td><td>Potência ao quadrado, potência geral e fatorial.</td><td>5! = 120</td></tr>
+          <tr><td>π, e</td><td>Constantes pi e número de Euler.</td><td>2π ≈ 6,283</td></tr>
+          <tr><td>1/x</td><td>Inverso multiplicativo do valor atual.</td><td>1/4 = 0,25</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tip"><strong>Graus ou radianos?</strong> Use o seletor Ângulo para escolher a unidade usada nas funções trigonométricas. Por exemplo, sin(90) = 1 em graus; sin(π/2) = 1 em radianos.</div>
+      <p>O botão <strong>2nd</strong> alterna algumas teclas para suas funções alternativas, como asin, acos, atan, eˣ, 10ˣ, ∛, x³ e |x|.</p>
+    </section>
+
+    <section class="guide-section" id="ferramentas">
+      <div class="section-kicker">03 · CÁLCULOS PRÁTICOS</div>
+      <h2>Ferramentas de rotina</h2>
+      <p>Na aba <strong>Ferramentas</strong>, escolha uma opção. Preencha os campos apresentados e o resultado será atualizado automaticamente.</p>
+      <div class="tool-guide-grid">
+        <article><h3>Desconto</h3><p>Informe o preço original e o percentual de desconto. Ex.: R$ 200 com 15% de desconto resulta em R$ 170.</p></article>
+        <article><h3>Aumento</h3><p>Informe o valor atual e o percentual de aumento para descobrir o novo valor e a diferença.</p></article>
+        <article><h3>Dividir conta</h3><p>Informe o total, a quantidade de pessoas e, se houver, a gorjeta em percentual. O total com gorjeta é dividido igualmente.</p></article>
+        <article><h3>Regra de três</h3><p>Preencha A, B e C para resolver A/B = C/X. O resultado mostra o valor de X.</p></article>
+        <article><h3>Média</h3><p>Informe pelo menos duas notas ou valores. Os campos adicionais são opcionais e vazios não entram na média.</p></article>
+        <article><h3>Margem</h3><p>Compare custo e preço de venda. A ferramenta mostra lucro, margem sobre a venda e markup sobre o custo.</p></article>
+        <article><h3>Juros simples</h3><p>Informe capital, taxa mensal e quantidade de meses. Os juros são calculados sobre o capital inicial.</p></article>
+        <article><h3>Juros compostos</h3><p>Informe capital, taxa mensal e meses. Os juros são incorporados ao saldo a cada período.</p></article>
+        <article><h3>Unidades</h3><p>Digite o valor, escolha as unidades de origem e destino. Só é possível converter unidades da mesma categoria.</p></article>
+      </div>
+      <div class="tip"><strong>Atenção às taxas:</strong> nas ferramentas de juros, a taxa é mensal e o período deve ser informado em meses. Confira se a unidade do período corresponde à taxa utilizada.</div>
+    </section>
+
+    <section class="guide-section" id="memoria">
+      <div class="section-kicker">04 · RECURSOS EXTRAS</div>
+      <h2>Memória e histórico</h2>
+      <div class="feature-row"><strong>MC</strong><p>Limpa o valor guardado na memória.</p></div>
+      <div class="feature-row"><strong>MR</strong><p>Insere o valor guardado na expressão atual.</p></div>
+      <div class="feature-row"><strong>M+</strong><p>Soma o valor atual à memória.</p></div>
+      <div class="feature-row"><strong>M−</strong><p>Subtrai o valor atual da memória.</p></div>
+      <p>O histórico guarda até 30 cálculos neste navegador. Use <strong>Usar</strong> para recuperar um resultado ou <strong>Limpar</strong> para apagar a lista. O botão de copiar no visor copia a expressão ou o último resultado.</p>
+      <p class="muted-note">Memória e histórico são locais: não são sincronizados entre dispositivos e podem ser apagados ao limpar os dados do navegador.</p>
+    </section>
+
+    <section class="guide-section" id="atalhos">
+      <div class="section-kicker">05 · PRODUTIVIDADE</div>
+      <h2>Atalhos do teclado</h2>
+      <div class="shortcut-list">
+        <span><kbd>0–9</kbd> números</span><span><kbd>+ − * /</kbd> operações</span><span><kbd>Enter</kbd> calcular</span><span><kbd>Backspace</kbd> apagar</span><span><kbd>Esc</kbd> limpar</span><span><kbd>( )</kbd> parênteses</span><span><kbd>^</kbd> potência</span><span><kbd>!</kbd> fatorial</span>
+      </div>
+      <p>Na aba científica, também é possível digitar <kbd>s</kbd> para seno, <kbd>c</kbd> para cosseno, <kbd>t</kbd> para tangente, <kbd>l</kbd> para logaritmo natural, <kbd>r</kbd> para raiz quadrada, <kbd>p</kbd> para π e <kbd>e</kbd> para a constante de Euler.</p>
+    </section>
+    <footer class="guide-footer">Calculadora Studio · Desenvolvido por <strong>Paula Oliveira</strong> · <a href="index.html">Voltar ao início</a></footer>
+  </main>
+  <script>
+    (() => {
+      try {
+        const theme = localStorage.getItem("calculadoraStudio.theme");
+        const skin = localStorage.getItem("calculadoraStudio.skin");
+        if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+        if (["blue", "green", "violet", "rose"].includes(skin)) document.documentElement.dataset.skin = skin;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta && theme === "dark") meta.content = "#1b1a18";
+      } catch { /* A página continua disponível mesmo sem armazenamento local. */ }
+    })();
+  </script>
+</body>
+</html>
